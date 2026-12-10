@@ -8,10 +8,29 @@ const $ = (id) => document.getElementById(id);
 let base = {}, feedback = [];
 
 // ---- Sesión ----
+console.log("admin.js cargado"); // primera línea del archivo
+
 $("btn-login").onclick = async () => {
-  try { await login($("email").value, $("pass").value); }
-  catch { $("login-msg").innerHTML = `<div class="toast err">Credenciales incorrectas.</div>`; }
+  try {
+    await login($("email").value, $("pass").value);
+  } catch (err) {
+    console.error(err);
+    $("login-msg").innerHTML = `<div class="toast err">Error: ${err.code}</div>`;
+  }
 };
+
+async function refresh() {
+  try {
+    [base, feedback] = await Promise.all([loadBase(), loadAllFeedback()]);
+  } catch (err) {
+    console.error(err);
+    $("summary").innerHTML = `<div class="toast err">Error al leer datos: ${err.code}</div>`;
+    return;
+  }
+  $("seed").classList.toggle("hidden", Object.keys(base).length > 0);
+  renderSummary();
+  renderTable();
+}
 $("btn-logout").onclick = logout;
 onUser((user) => {
   $("login").classList.toggle("hidden", !!user);
@@ -19,13 +38,7 @@ onUser((user) => {
   if (user) refresh();
 });
 
-// ---- Datos ----
-async function refresh() {
-  [base, feedback] = await Promise.all([loadBase(), loadAllFeedback()]);
-  $("seed").classList.toggle("hidden", Object.keys(base).length > 0);
-  renderSummary();
-  renderTable();
-}
+
 
 $("btn-reload").onclick = refresh;
 $("keep").onchange = renderTable;
