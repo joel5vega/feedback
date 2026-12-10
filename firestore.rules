@@ -1,0 +1,21 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /feedback/{id} {
+      // Cualquiera con el enlace puede enviar feedback (campos de texto acotados)...
+      allow create, update: if request.resource.data.keys().hasOnly(
+          ['subject','teacher','studentId','studentName','academico','conductual',
+           'familia','observaciones','updatedAt'])
+        && request.resource.data.subject is string
+        && request.resource.data.studentId is string;
+      // ...pero solo TÚ puedes leer. Cambia el correo por el tuyo.
+      allow read: if request.auth != null
+        && request.auth.token.email == 'TU_CORREO@gmail.com';
+    }
+    // Texto original del informe: solo administrador.
+    match /base/{id} {
+      allow read, write: if request.auth != null
+        && request.auth.token.email == 'TU_CORREO@gmail.com';
+    }
+  }
+}

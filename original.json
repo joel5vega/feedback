@@ -1,0 +1,262 @@
+[
+ {
+  "id": "e01",
+  "tag": "Avance destacado",
+  "original": {
+   "academico": "Presenta un desempeño académico destacado y demuestra un buen dominio de los contenidos evaluados. Mantiene resultados satisfactorios en las actividades y evaluaciones desarrolladas durante la gestión.",
+   "conductual": "Mantiene una relación positiva con sus compañeros y se muestra dispuesto a colaborar y brindar ayuda cuando es necesario. Su actitud favorece la convivencia y el trabajo en el aula.",
+   "familia": "La familia participa en las entrevistas cuando es convocada y brinda acompañamiento a las actividades escolares. Se evidencia disposición para apoyar el proceso educativo.",
+   "observaciones": "Se recomienda continuar fortaleciendo su autonomía y participación colaborativa, asignándole responsabilidades y oportunidades para apoyar actividades grupales. Realizar seguimiento periódico de sus avances y mantener la comunicación con la familia."
+  }
+ },
+ {
+  "id": "e02",
+  "tag": "Apoyo en convivencia y autonomía",
+  "original": {
+   "academico": "Demuestra un nivel alto de comprensión de los contenidos; sin embargo, presenta dificultades para iniciar y concluir las actividades y trabajos, tanto en el aula como en casa. Requiere fortalecer la constancia y la organización para completar sus responsabilidades escolares.",
+   "conductual": "En algunas ocasiones presenta conductas que interrumpen el desarrollo de la clase y afectan la interacción con sus compañeros; también se han observado respuestas agresivas en determinadas situaciones. Necesita acompañamiento para fortalecer el respeto, la autorregulación y la resolución pacífica de conflictos.",
+   "familia": "La madre mantiene contacto con la institución y asiste a entrevistas cuando es convocada; no obstante, el acompañamiento de las actividades escolares se observa de manera parcial. Es importante establecer acuerdos de seguimiento compartido.",
+   "observaciones": "Establecer acuerdos de convivencia claros, reforzar positivamente las conductas adecuadas y supervisar el inicio y la conclusión de las tareas en el aula. Mantener comunicación periódica con la familia para revisar avances y compromisos."
+  }
+ },
+ {
+  "id": "e03",
+  "tag": "Participación y liderazgo",
+  "original": {
+   "academico": "Presenta un buen desempeño académico en las diferentes áreas y demuestra una adecuada comprensión de los contenidos trabajados. Participa activamente en clase y muestra interés por las actividades.",
+   "conductual": "Es un estudiante participativo y espontáneo; sin embargo, en ocasiones se muestra inquieto, conversa y se distrae durante las actividades. Tiene iniciativa y potencial para asumir roles de liderazgo, por lo que necesita fortalecer la autorregulación y el respeto de los turnos de participación.",
+   "familia": "La madre se mantiene pendiente del proceso educativo y participa en las reuniones convocadas por la institución. Se evidencia disposición para acompañar el desarrollo escolar del estudiante.",
+   "observaciones": "Aprovechar su interés por el fútbol y su iniciativa para asignarle responsabilidades positivas dentro de actividades grupales. Reforzar los acuerdos de convivencia, la concentración y los hábitos de orden y presentación de tareas, con seguimiento conjunto entre docente y familia."
+  }
+ },
+ {
+  "id": "e04",
+  "tag": "Convivencia y autorregulación",
+  "original": {
+   "academico": "Presenta un buen desempeño en las diferentes áreas; sin embargo, en ocasiones encuentra dificultad en las evaluaciones escritas. Se recomienda continuar fortaleciendo la comprensión de consignas y la aplicación autónoma de los contenidos en este tipo de actividades.",
+   "conductual": "Participa activamente en clase, aunque en algunas ocasiones sus juegos con compañeros pueden adquirir un carácter brusco y utiliza expresiones poco apropiadas. Requiere fortalecer el respeto, el cuidado de los demás y el uso de un lenguaje adecuado.",
+   "familia": "Ambos padres se mantienen pendientes del proceso educativo del estudiante. Este acompañamiento constituye un apoyo importante para dar continuidad a las estrategias de aula.",
+   "observaciones": "Proponer actividades complementarias y graduadas que refuercen los aprendizajes y la preparación para evaluaciones escritas. Trabajar acuerdos sobre el juego respetuoso y el lenguaje apropiado, realizando seguimiento con la familia."
+  }
+ },
+ {
+  "id": "e05",
+  "tag": "Organización y responsabilidad",
+  "original": {
+   "academico": "Demuestra buen razonamiento y capacidad para comprender los contenidos; sin embargo, presenta dificultades para realizar y concluir las tareas tanto en el aula como en casa. Necesita fortalecer la constancia y la organización de sus actividades.",
+   "conductual": "Mantiene una buena relación con sus compañeros y no se reportan conflictos significativos en la convivencia. Se desenvuelve adecuadamente en las interacciones cotidianas del aula.",
+   "familia": "La familia participa en actividades escolares; sin embargo, se observa la necesidad de prestar mayor atención al seguimiento de las tareas y trabajos del estudiante. Conviene fortalecer la comunicación sobre sus responsabilidades pendientes.",
+   "observaciones": "Implementar una lista de actividades pendientes y revisar diariamente el avance y la conclusión de los trabajos. Coordinar con la familia una rutina breve de revisión de tareas para favorecer la responsabilidad y la continuidad."
+  }
+ },
+ {
+  "id": "e06",
+  "tag": "Integración social",
+  "original": {
+   "academico": "Presenta un buen desempeño académico y logra comprender los contenidos, aunque algunas actividades de razonamiento requieren mayor acompañamiento. Avanza cuando cuenta con explicaciones y orientación para resolver los ejercicios.",
+   "conductual": "Tiende a mantener interacciones limitadas con sus compañeros y suele preferir realizar actividades de manera individual. Es importante favorecer gradualmente su integración y confianza en el trabajo grupal, respetando su ritmo de participación.",
+   "familia": "La madre se mantiene pendiente y brinda apoyo para completar tareas y participar en las actividades escolares. Se cuenta con disposición familiar para acompañar su proceso.",
+   "observaciones": "Promover actividades cooperativas en parejas y grupos pequeños, asignándole roles sencillos que faciliten su participación. Reforzar el razonamiento mediante ejercicios guiados y mantener comunicación con la familia sobre sus avances."
+  }
+ },
+ {
+  "id": "e07",
+  "tag": "Apoyo académico",
+  "original": {
+   "academico": "Presenta dificultades en el desempeño académico, especialmente en la escritura, la realización de trabajos y algunos ejercicios de razonamiento. Requiere apoyo frecuente, consignas claras y tiempo de práctica para avanzar en la conclusión de sus actividades.",
+   "conductual": "Mantiene una relación favorable con sus compañeros y se integra adecuadamente en las interacciones del aula. Esta fortaleza puede aprovecharse para favorecer su participación en actividades cooperativas.",
+   "familia": "El padre se mantiene pendiente de los trabajos escolares y acompaña el proceso educativo. Se recomienda continuar fortaleciendo la coordinación entre familia y docente para dar continuidad al apoyo.",
+   "observaciones": "Brindar acompañamiento individual durante las actividades, dividir las tareas en pasos breves y reforzar la escritura y el razonamiento mediante ejercicios graduales. Establecer una rutina de práctica y revisión en casa, con seguimiento periódico de los trabajos."
+  }
+ },
+ {
+  "id": "e08",
+  "tag": "Refuerzo en evaluaciones",
+  "original": {
+   "academico": "Presenta un rendimiento académico intermedio y requiere mayor apoyo para desarrollar las evaluaciones y mantener completos sus cartapacios. Se recomienda reforzar los contenidos que le resultan difíciles y promover hábitos de estudio y organización.",
+   "conductual": "Mantiene una relación positiva con un grupo de compañeras y participa en ese entorno de confianza. Se puede favorecer progresivamente una interacción más amplia con el resto del curso.",
+   "familia": "Durante la gestión, la madre no pudo acompañar de manera directa debido a motivos laborales y la estudiante quedó al cuidado de su tía. Conviene acordar con el adulto responsable un canal de comunicación para el seguimiento escolar.",
+   "observaciones": "Revisar periódicamente el avance de los contenidos y el estado del cartapacio, identificando oportunamente los temas que requieren refuerzo. Acordar con la familia o adulta responsable una rutina de revisión de tareas y preparación para las evaluaciones."
+  }
+ },
+ {
+  "id": "e09",
+  "tag": "Razonamiento y convivencia",
+  "original": {
+   "academico": "Presenta un rendimiento académico intermedio y demuestra buenas habilidades de razonamiento, aunque necesita continuar fortaleciéndolas para resolver actividades con mayor seguridad. Se recomienda reforzar los contenidos mediante ejercicios de aplicación y práctica constante.",
+   "conductual": "Se han presentado desacuerdos y conflictos con algunos compañeros relacionados con malentendidos. Requiere acompañamiento para fortalecer la comunicación asertiva, la escucha y la resolución respetuosa de diferencias.",
+   "familia": "Los padres se mantienen pendientes de su proceso escolar; sin embargo, muestran menor participación en actividades extracurriculares. Es conveniente mantener una comunicación clara sobre las necesidades y avances académicos.",
+   "observaciones": "Fortalecer el razonamiento mediante actividades progresivas y trabajar estrategias de diálogo y resolución de conflictos. Dar seguimiento a la puntualidad y asistencia, conversando con la familia sobre su importancia para evitar interrupciones en el avance de los contenidos."
+  }
+ },
+ {
+  "id": "e10",
+  "tag": "Avance destacado y liderazgo",
+  "original": {
+   "academico": "Presenta un desempeño académico excelente y demuestra un adecuado dominio de los contenidos desarrollados durante la gestión. Mantiene un buen ritmo de trabajo y responde satisfactoriamente a las actividades propuestas.",
+   "conductual": "Mantiene una buena relación con sus compañeros y demuestra disposición para colaborar en el aula. Se destaca por su iniciativa para apoyar a la docente y asumir responsabilidades de liderazgo.",
+   "familia": "La madre se mantiene pendiente del proceso educativo de la estudiante. Se evidencia acompañamiento familiar.",
+   "observaciones": "Ofrecer oportunidades para desarrollar su liderazgo mediante responsabilidades y actividades cooperativas, promoviendo que escuche y valore las ideas de sus compañeros. Continuar estimulando sus aprendizajes con retos de ampliación y mantener comunicación con la familia."
+  }
+ },
+ {
+  "id": "e11",
+  "tag": "Convivencia y liderazgo",
+  "original": {
+   "academico": "Presenta un excelente desempeño académico en las diferentes áreas y demuestra seguridad en el desarrollo de las actividades. Mantiene un cartapacio organizado y evidencia responsabilidad en sus trabajos.",
+   "conductual": "Aunque se han presentado algunos conflictos con compañeros, también participa en espacios de confraternización y mantiene vínculos positivos dentro del grupo. Se recomienda fortalecer el diálogo y la resolución respetuosa de desacuerdos.",
+   "familia": "La abuela se mantiene presente y acompaña de manera constante el proceso educativo. Su participación favorece el seguimiento de las actividades escolares.",
+   "observaciones": "Promover actividades cooperativas que fortalezcan la convivencia, la empatía y la resolución pacífica de conflictos. Aprovechar sus habilidades de liderazgo y responsabilidad, manteniendo el acompañamiento familiar."
+  }
+ },
+ {
+  "id": "e12",
+  "tag": "Integración y convivencia",
+  "original": {
+   "academico": "Demuestra un excelente desempeño académico, tanto en las actividades del cartapacio como en las evaluaciones. Evidencia responsabilidad y un buen dominio de los contenidos trabajados.",
+   "conductual": "Presenta poca interacción espontánea con sus compañeros y suele mantener vínculos sociales limitados. Se recomienda favorecer espacios de integración que le permitan desarrollar confianza y fortalecer sus relaciones interpersonales.",
+   "familia": "La madre se mantiene presente y atenta a las actividades escolares. Se cuenta con acompañamiento familiar para dar continuidad al proceso educativo.",
+   "observaciones": "Proponer trabajos en parejas y pequeños grupos con roles definidos, promoviendo gradualmente la colaboración y la comunicación con diferentes compañeros. Mantener el seguimiento de su integración, respetando su ritmo y reforzando sus avances."
+  }
+ },
+ {
+  "id": "e13",
+  "tag": "Ampliación de aprendizajes",
+  "original": {
+   "academico": "Presenta un excelente desempeño en las diferentes áreas y resuelve las actividades con rapidez y seguridad. Demuestra facilidad para comprender y aplicar los contenidos trabajados.",
+   "conductual": "Mantiene una buena relación con sus compañeros y participa adecuadamente en las actividades del aula. Su disposición favorece el trabajo y la convivencia grupal.",
+   "familia": "La madre se mantiene pendiente del proceso educativo del estudiante. Se evidencia acompañamiento familiar.",
+   "observaciones": "Proponer actividades de ampliación y desafíos de mayor complejidad para aprovechar su ritmo de aprendizaje y evitar tiempos de espera. Favorecer también actividades de colaboración en las que pueda compartir estrategias con sus compañeros."
+  }
+ },
+ {
+  "id": "e14",
+  "tag": "Refuerzo en evaluaciones",
+  "original": {
+   "academico": "Presenta un buen desempeño académico y mantiene un cartapacio adecuado; sin embargo, en algunas ocasiones encuentra dificultades en las evaluaciones. Requiere reforzar la preparación previa y la aplicación de los contenidos en situaciones evaluativas.",
+   "conductual": "Mantiene una buena relación con sus compañeros y se integra favorablemente en las actividades del curso. Su convivencia cotidiana constituye una fortaleza para el trabajo grupal.",
+   "familia": "La madre se mantiene pendiente de manera constante del proceso educativo y de las actividades escolares. Este acompañamiento puede contribuir al fortalecimiento de sus hábitos de estudio.",
+   "observaciones": "Establecer una rutina breve de repaso antes de las evaluaciones y revisar periódicamente que las actividades y el cartapacio estén completos. Mantener la coordinación con la madre para acompañar el cumplimiento de estas responsabilidades."
+  }
+ },
+ {
+  "id": "e15",
+  "tag": "Hábitos de estudio",
+  "original": {
+   "academico": "Presenta un buen desempeño académico; no obstante, sus resultados en las evaluaciones se ven afectados cuando no realiza una preparación previa. Necesita fortalecer los hábitos de estudio, el repaso y la planificación de sus responsabilidades.",
+   "conductual": "Mantiene una buena relación con sus compañeros y se desenvuelve adecuadamente en la convivencia del aula. No se reportan dificultades significativas en esta área.",
+   "familia": "La madre se mantiene pendiente del proceso educativo del estudiante. Se cuenta con apoyo familiar para acompañar el cumplimiento de sus actividades.",
+   "observaciones": "Acordar un horario de estudio y repaso antes de las evaluaciones, además de revisar periódicamente las actividades pendientes. Realizar un seguimiento del avance en clase para prevenir retrasos y fortalecer su autonomía."
+  }
+ },
+ {
+  "id": "e16",
+  "tag": "Apoyo en evaluaciones e integración",
+  "original": {
+   "academico": "Presenta un buen desempeño académico en general, aunque manifiesta dificultades en las evaluaciones escritas. Requiere reforzar la comprensión de consignas y la práctica de ejercicios similares a los trabajados en clase.",
+   "conductual": "Mantiene una interacción limitada con algunos compañeros y se han presentado situaciones de desacuerdo en el entorno escolar. Es importante fortalecer sus habilidades de comunicación, integración y resolución respetuosa de conflictos.",
+   "familia": "La madre realiza un seguimiento constante; también se han presentado desacuerdos con algunas familias relacionados con situaciones de convivencia del estudiante. Se recomienda mantener la comunicación por canales institucionales y centrar los acuerdos en el bienestar y acompañamiento escolar.",
+   "observaciones": "Reforzar los contenidos que presentan mayor dificultad mediante ejercicios guiados y preparación progresiva para las evaluaciones escritas. Promover actividades de integración y diálogo, manteniendo una comunicación institucional respetuosa con la familia."
+  }
+ },
+ {
+  "id": "e17",
+  "tag": "Organización y presentación",
+  "original": {
+   "academico": "Presenta un buen desempeño académico y comprende los contenidos trabajados; sin embargo, necesita mejorar el orden, la presentación y la legibilidad de sus trabajos. Se recomienda fortalecer los hábitos de escritura y organización.",
+   "conductual": "Mantiene una buena relación con sus compañeros y participa en un ambiente de convivencia favorable. Esta disposición puede aprovecharse en actividades colaborativas.",
+   "familia": "Los padres se mantienen pendientes del proceso educativo del estudiante. Se cuenta con acompañamiento familiar.",
+   "observaciones": "Realizar ejercicios breves y frecuentes de escritura, cuidando el tamaño de la letra, el espaciado y la presentación. Utilizar criterios sencillos de revisión antes de entregar los trabajos y dar seguimiento conjunto con la familia."
+  }
+ },
+ {
+  "id": "e18",
+  "tag": "Apoyo académico e integración",
+  "original": {
+   "academico": "Presenta dificultades en el rendimiento académico, especialmente en las evaluaciones y en la conclusión de los cartapacios. Requiere acompañamiento cercano para reforzar los contenidos, completar las actividades y avanzar de manera progresiva.",
+   "conductual": "Mantiene poca interacción con sus compañeros, por lo que es conveniente favorecer su integración en actividades guiadas. Se recomienda observar su participación y brindarle oportunidades de colaboración en un entorno de confianza.",
+   "familia": "No se cuenta con evidencia de una respuesta constante a las convocatorias de entrevista ni de revisión regular de la agenda escolar. Es necesario establecer un canal de comunicación efectivo con la familia para acordar el acompañamiento de las actividades.",
+   "observaciones": "Realizar seguimiento frecuente de sus tareas y avances en clase, priorizando actividades esenciales y refuerzo de los contenidos que presentan mayor dificultad. Convocar a la familia por un canal institucional y acordar compromisos concretos de revisión y acompañamiento."
+  }
+ },
+ {
+  "id": "e19",
+  "tag": "Convivencia y finalización de tareas",
+  "original": {
+   "academico": "Presenta un rendimiento académico intermedio; se destaca en las actividades orales, mientras que las evaluaciones escritas le resultan más difíciles. Mantiene sus cartapacios al día cuando recibe indicaciones y seguimiento.",
+   "conductual": "Se han observado conflictos con varios compañeros, lo que dificulta algunas interacciones y actividades grupales. Necesita fortalecer el respeto de acuerdos, la colaboración y la resolución pacífica de desacuerdos.",
+   "familia": "La madre se mantiene pendiente de los trabajos escolares; sin embargo, se han presentado dificultades de convivencia durante actividades en equipo o trabajos en clase. Conviene coordinar estrategias comunes para favorecer su participación y relación con el grupo.",
+   "observaciones": "Reforzar la expresión escrita y la preparación para evaluaciones mediante ejercicios guiados. Establecer límites y acuerdos claros para el trabajo en aula y en equipo, acompañando la finalización de tareas y revisando periódicamente los avances con la familia."
+  }
+ },
+ {
+  "id": "e20",
+  "tag": "Refuerzo en evaluaciones",
+  "original": {
+   "academico": "Presenta un rendimiento académico intermedio; en el trabajo cotidiano del aula demuestra un desempeño adecuado, aunque las evaluaciones escritas le resultan más difíciles. Requiere fortalecer la preparación y la seguridad al responder por escrito.",
+   "conductual": "Mantiene una buena relación con sus compañeros y se integra favorablemente en el grupo. Su disposición para convivir y trabajar con otros constituye una fortaleza.",
+   "familia": "El padre se encuentra presente en su proceso educativo y se observa acompañamiento; sin embargo, no suele asistir a las entrevistas convocadas. Se recomienda fortalecer la comunicación directa con la familia para revisar los avances y necesidades.",
+   "observaciones": "Realizar ejercicios de práctica y repaso antes de las evaluaciones escritas, además de controlar periódicamente el avance de las actividades para evitar retrasos. Mantener comunicación con el padre mediante los canales institucionales."
+  }
+ },
+ {
+  "id": "e21",
+  "tag": "Consolidación de aprendizajes",
+  "original": {
+   "academico": "Presenta un buen rendimiento académico y demuestra un desempeño favorable en las diferentes áreas. Se recomienda continuar fortaleciendo sus habilidades y consolidar hábitos de trabajo ordenado.",
+   "conductual": "Mantiene una buena relación con sus compañeros y participa adecuadamente en la convivencia del aula. Su actitud favorece el desarrollo de actividades grupales.",
+   "familia": "La madre se mantiene pendiente y responde cuando se presentan situaciones que requieren su atención. Se evidencia disposición para acompañar el proceso educativo.",
+   "observaciones": "Acompañar el desarrollo de las actividades para prevenir retrasos y reforzar la presentación escrita, especialmente la legibilidad y el orden de la letra. Revisar periódicamente sus trabajos y reconocer sus avances."
+  }
+ },
+ {
+  "id": "e22",
+  "tag": "Precisión en actividades",
+  "original": {
+   "academico": "Presenta un rendimiento académico intermedio y encuentra dificultades principalmente en las evaluaciones. Necesita reforzar los contenidos y revisar cuidadosamente sus respuestas para mejorar la precisión y la presentación de los ejercicios.",
+   "conductual": "Mantiene una buena relación con sus compañeros y se integra adecuadamente en el grupo. Esta fortaleza puede aprovecharse para promover su participación en actividades cooperativas.",
+   "familia": "La madre se mantiene pendiente de la estudiante; sin embargo, el acompañamiento de las tareas en casa es limitado. Conviene establecer acuerdos sencillos para fortalecer la continuidad del trabajo escolar.",
+   "observaciones": "Reforzar los temas que presentan mayor dificultad mediante ejercicios guiados y revisar que las respuestas estén completas, correctas y bien escritas. Acordar con la familia una rutina de revisión de tareas en casa y realizar seguimiento periódico."
+  }
+ },
+ {
+  "id": "e23",
+  "tag": "Ampliación y habilidades sociales",
+  "original": {
+   "academico": "Presenta un excelente rendimiento en las evaluaciones y un buen desempeño en sus cartapacios. Demuestra capacidad para alcanzar resultados destacados y puede continuar ampliando sus aprendizajes.",
+   "conductual": "Mantiene una buena relación con sus compañeros; sin embargo, en algunas ocasiones se comunica de manera muy directa. Se recomienda fortalecer la empatía y el cuidado en la forma de expresar sus opiniones.",
+   "familia": "Los padres se mantienen pendientes del proceso educativo del estudiante. Se cuenta con acompañamiento familiar.",
+   "observaciones": "Proponer desafíos y actividades de ampliación que le permitan desarrollar su potencial y mantener la motivación por superarse. Trabajar la comunicación respetuosa y la empatía, brindando retroalimentación sobre sus interacciones con los compañeros."
+  }
+ },
+ {
+  "id": "e24",
+  "tag": "Continuidad del buen desempeño",
+  "original": {
+   "academico": "Presenta un buen rendimiento académico en la mayoría de las áreas y mantiene un cartapacio adecuado. Demuestra un desempeño favorable en las actividades desarrolladas durante la gestión.",
+   "conductual": "Mantiene una buena relación con sus compañeros y se desenvuelve favorablemente en el grupo. Su convivencia constituye una fortaleza para el trabajo en el aula.",
+   "familia": "La madre se mantiene pendiente y está disponible para atender situaciones o comunicaciones relacionadas con el proceso escolar. Se recomienda conservar este canal de comunicación.",
+   "observaciones": "Mantener el control periódico de las actividades realizadas en clase y verificar que los trabajos se encuentren completos y ordenados. Continuar estimulando su desempeño y comunicar oportunamente a la familia cualquier aspecto que requiera apoyo."
+  }
+ },
+ {
+  "id": "e25",
+  "tag": "Integración y confianza",
+  "original": {
+   "academico": "Presenta un buen rendimiento académico, especialmente en las evaluaciones; sin embargo, necesita mejorar el orden y la legibilidad de la escritura en su cartapacio. Se recomienda fortalecer la presentación de sus trabajos sin descuidar sus logros académicos.",
+   "conductual": "Su interacción con algunos compañeros es limitada y manifiesta la percepción de no ser aceptado por ellos. Requiere acompañamiento para fortalecer su confianza, expresar cómo se siente y desarrollar vínculos positivos con el grupo.",
+   "familia": "Los padres se mantienen pendientes del proceso educativo del estudiante. Se cuenta con disposición familiar para acompañar las estrategias que se acuerden.",
+   "observaciones": "Revisar periódicamente el avance y la presentación del cartapacio, reforzando el orden y la escritura mediante pautas concretas. Promover actividades de integración y brindar reconocimiento positivo a sus esfuerzos y avances, manteniendo comunicación con la familia."
+  }
+ },
+ {
+  "id": "e26",
+  "tag": "Razonamiento lógico e integración",
+  "original": {
+   "academico": "Presenta un buen rendimiento académico y demuestra una adecuada adaptación a las actividades escolares. Se recomienda continuar fortaleciendo el razonamiento lógico mediante ejercicios que estimulen la observación, el análisis y la resolución de problemas.",
+   "conductual": "Se relaciona favorablemente con sus compañeros a pesar de haberse incorporado recientemente al grupo. Muestra disposición para integrarse y participar en la convivencia del curso.",
+   "familia": "Los padres se mantienen pendientes del proceso educativo de la estudiante. Se cuenta con acompañamiento familiar.",
+   "observaciones": "Proponer actividades progresivas de razonamiento lógico y resolución de problemas para desarrollar sus habilidades. Continuar favoreciendo su integración al grupo y realizar seguimiento de sus avances académicos y sociales."
+  }
+ }
+]
