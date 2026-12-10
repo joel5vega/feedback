@@ -1,35 +1,34 @@
-// Formulario público: elegir asignatura → llenar estudiantes → enviar.
+// Formulario público: asignatura → estudiantes → resumen → enviar → inicio.
 import { SUBJECTS, CATEGORIES, subjectLabel } from "./data.js";
 import { STUDENTS } from "./students.js";
 import { saveFeedback } from "./firebase.js";
 
 const $ = (id) => document.getElementById(id);
+const STEPS = ["step-subject", "step-students", "step-summary", "step-done"];
 let subject = null;
+let homeTimer = null;
+
+// Muestra un solo paso a la vez.
+const show = (id) => STEPS.forEach((s) => $(s).classList.toggle("hidden", s !== id));
+const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 // ---- Paso 1: menú de asignaturas ----
 $("subjects").innerHTML = SUBJECTS.map((s) => `<button data-id="${s.id}">${s.label}</button>`).join("");
 $("subjects").addEventListener("click", (e) => {
-  const id = e.target.dataset.id;
-  if (id) startSubject(id);
+  if (e.target.dataset.id) startSubject(e.target.dataset.id);
 });
 
 function startSubject(id) {
   subject = id;
   $("subject-title").textContent = subjectLabel(id);
-  $("step-subject").classList.add("hidden");
-  $("step-students").classList.remove("hidden");
   renderStudents();
   updateCount();
+  show("step-students");
 }
-
-$("back").onclick = () => {
-  $("step-students").classList.add("hidden");
-  $("step-subject").classList.remove("hidden");
-};
+$("back").onclick = () => show("step-subject");
 
 // ---- Paso 2: lista de estudiantes (acordeón) ----
 function renderStudents() {
-  $("msg").innerHTML = "";
   $("students").innerHTML = STUDENTS.map((s) => `
     <details class="student" data-id="${s.id}">
       <summary><span>${s.n}. ${s.name}</span><span class="dot"></span></summary>
@@ -41,7 +40,7 @@ function renderStudents() {
     </details>`).join("");
 }
 
-// Lee los estudiantes con al menos un campo lleno.
+// Estudiantes con al menos un campo lleno.
 function collect() {
   return [...document.querySelectorAll("details.student")].flatMap((el) => {
     const fields = {};
@@ -63,16 +62,41 @@ function updateCount() {
 }
 $("students").addEventListener("input", updateCount);
 
-// ---- Envío ----
-$("send").onclick = async () => {
+// ---- Paso 3: resumen antes de enviar ----
+$("send").onclick = () => {
   const entries = collect();
-  $("send").disabled = true;
+  $("summary-sub").textContent =
+    `${subjectLabel(subject)} · ${entries.length} estudiante${entries.length === 1 ? "" : "s"}`;
+  $("summary-list").innerHTML = entries.map(({ student, fields }) => `
+    <div class="card">
+      <strong>${student.n}. ${student.name}</strong>
+      ${CATEGORIES.filter((c) => fields[c.id]).map((c) =>
+        `<div class="muted"><b>${c.label}:</b> ${esc(fields[c.id])}</div>`).join("")}
+    </div>`).join("");
+  $("msg").innerHTML = "";
+  show("step-summary");
+};
+
+$("add-more").onclick = () => show("step-students"); // conserva lo ya escrito
+
+// ---- Envío ----
+$("confirm").onclick = async () => {
+  $("confirm").disabled = true;
   try {
-    await saveFeedback(subject, $("teacher").value.trim(), entries);
-    $("msg").innerHTML = `<div class="toast">✓ Enviado (${entries.length}). Puedes seguir editando y reenviar: se actualiza.</div>`;
+    await saveFeedback(subject, $("teacher").value.trim(), collect());
+    show("step-done");
+    homeTimer = setTimeout(goHome, 4000);
   } catch (err) {
     console.error(err);
     $("msg").innerHTML = `<div class="toast err">No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.</div>`;
   }
-  $("send").disabled = false;
+  $("confirm").disabled = false;
 };
+
+// ---- Volver al inicio ----
+function goHome() {
+  clearTimeout(homeTimer);
+  subject = null;
+  show("step-subject");
+}
+$("go-home").onclick = goHome;

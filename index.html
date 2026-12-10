@@ -13,7 +13,7 @@
   <!-- Paso 1: asignatura -->
   <section id="step-subject">
     <p class="muted">1 de 2 · Elige tu asignatura</p>
-    <label for="teacher">Tu nombre <small>(opcional)</small></label>
+    <label for="teacher">Tu nombre</label>
     <input id="teacher" autocomplete="name">
     <div class="grid" id="subjects" style="margin-top:14px"></div>
   </section>
@@ -26,33 +26,31 @@
     </div>
     <p class="muted">2 de 2 · Abre solo a los estudiantes sobre quienes quieras comentar. Llena lo que consideres necesario.</p>
     <div id="students"></div>
-    <div id="msg"></div>
     <div class="bar">
       <span class="muted" id="count">0 estudiantes</span>
-      <button class="primary" id="send" disabled>Enviar feedback</button>
+      <button class="primary" id="send" disabled>Revisar y enviar</button>
     </div>
+  </section>
+
+  <!-- Paso 3: resumen -->
+  <section id="step-summary" class="hidden">
+    <h2>Resumen del envío</h2>
+    <p class="muted" id="summary-sub"></p>
+    <div id="summary-list"></div>
+    <div id="msg"></div>
+    <div class="bar">
+      <button id="add-more">+ Añadir otro</button>
+      <button class="primary" id="confirm">Enviar</button>
+    </div>
+  </section>
+
+  <!-- Éxito -->
+  <section id="step-done" class="hidden card">
+    <h2>✓ ¡Feedback enviado!</h2>
+    <p class="muted">Gracias. Volviendo al inicio…</p>
+    <button id="go-home">Ir al inicio ahora</button>
   </section>
 </main>
 <script type="module" src="js/form.js"></script>
-<script type="module">
-  // Import the functions you need from the SDKs you need
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
-  // TODO: Add SDKs for Firebase products that you want to use
-  // https://firebase.google.com/docs/web/setup#available-libraries
-
-  // Your web app's Firebase configuration
-  const firebaseConfig = {
-    apiKey: "AIzaSyBN96TZDnWs7nJ-Z_HQTHVZ51QGgDFXemI",
-    authDomain: "mis-proyectos-genericos.firebaseapp.com",
-    databaseURL: "https://mis-proyectos-genericos-default-rtdb.firebaseio.com",
-    projectId: "mis-proyectos-genericos",
-    storageBucket: "mis-proyectos-genericos.firebasestorage.app",
-    messagingSenderId: "50371688478",
-    appId: "1:50371688478:web:e28c5130664e3d49b7160f"
-  };
-
-  // Initialize Firebase
-  const app = initializeApp(firebaseConfig);
-</script>
 </body>
 </html>
